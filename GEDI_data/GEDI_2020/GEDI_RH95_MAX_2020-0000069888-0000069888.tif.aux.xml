@@ -1,0 +1,13 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>rh95</Description>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">1.4900000095367</MDI>
+      <MDI key="STATISTICS_MAXIMUM">128.210007</MDI>
+      <MDI key="STATISTICS_MEAN">2.5392649388058</MDI>
+      <MDI key="STATISTICS_STDDEV">4.9834935225243</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">0.01116</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
